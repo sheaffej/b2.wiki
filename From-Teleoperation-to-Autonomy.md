@@ -1,5 +1,3 @@
-### From Teleoperation to Autonomy
-
 |![](docs/images/20180310/teleop_setup.jpg)|
 |:---:|
 | B2's teleoperation setup|
