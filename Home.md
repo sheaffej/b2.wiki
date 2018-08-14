@@ -1,7 +1,5 @@
 # B2 - Hide & Seek Robot
 
-### *This project is not yet complete*
-
 This is my ROS project consisting of the custom code for my robot named **B2**.
 
 ### What is B2?
