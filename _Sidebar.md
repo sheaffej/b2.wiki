@@ -1,2 +1,2 @@
-The B2 robot
-The Initial Design
+* [The B2 Robot]()
+* [The Initial Design](The-Initial-Design)
