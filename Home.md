@@ -1,4 +1,5 @@
 # B2 - Hide & Seek Robot
+[![Build Status](https://travis-ci.org/sheaffej/b2.svg?branch=master)](https://travis-ci.org/sheaffej/b2) [![Coverage Status](https://coveralls.io/repos/github/sheaffej/b2/badge.svg?branch=HEAD)](https://coveralls.io/github/sheaffej/b2?branch=HEAD)
 
 This is my ROS project consisting of the custom code for my robot named **B2**.
 
