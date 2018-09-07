@@ -48,3 +48,5 @@ In the end, the equations and libraries I used to calculate odometry have the li
 This answer below by Christoph Rösmann ultimately was the template I used for my odometry calculations. I came across this page early on during my research, and it made very little sense to me at that time. But then after studying the other topics above, when I stumbled on this page again this answer really pulled it all together for me.
 
 * [https://answers.ros.org/question/231942/computing-odometry-from-two-velocities/](https://answers.ros.org/question/231942/computing-odometry-from-two-velocities/)
+
+**Next:** [Starting with Teleoperation](https://github.com/sheaffej/b2/wiki/Starting-with-Teleoperation)
