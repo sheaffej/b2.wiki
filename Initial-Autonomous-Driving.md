@@ -25,3 +25,25 @@ For example:
   * Maybe need to increase the loop_hz in the nodes
 * B2 is not driving very straight, which will really throw off its odometry
   * I may need to spend some more time calibrating the Roboclaw PID controller so that a specific QPPS results in the right motor speed
+
+Update: 19 Aug 2018
+After simply tuning some of the ROS node parameters, B2 is driving a lot better! As I let B2 drive around the kitchen (without the cat this time) monitoring the topics for the IR sensors, cmd_vel Twist, and Roboclaw SpeedCommand messages, I noticed a few things:
+* The QPPS rates to the Roboclaw during a turn were really low.
+  * This explained why B2 was turning so slowly
+  * But the QPPS rates to the Roboclaw when driving straight were at the max of 3700 QPPS
+  * Solution: I increased the `max_turn_speed` parameter to 1 pi/sec (from 0.25 pi/sec)
+* The IR sensors were sluggish in reporting obstacles
+  * Which is why B2 in the first test would sometimes stop just as it lightly impacted the wall
+    * Keep in mind, B2 has no impact sensors. So this told me that the IR sensors were detecting the wall, but too slowly.
+  * Solution: I realized I had left the `pub_hz` parameter (aka the hz of the main loop) of the ir_sensors node at testing/debugging rate of 1 hz. Increased this to 10 hz and voila! The walls were being detected in a very responsive manner.
+* I also noticed that the roboclaw_node was consuming quite a lot of CPU
+  * It was using around 40% CPU on the Raspberry Pi3, where other nodes were only using less than 10%
+  * This didn't seem right, since the roboclaw nodes is really just an interface for the SPI2 serial comm to the Roboclaw controller
+  * I found the loop_hz parameter at 100, which doesn't need to be that high. The other nodes are looping at 10 hz, so no reason to have the roboclaw node looping 10 times for each time the other nodes loop
+  * Solution: Changed the roboclaw_node's `loop_hz` parameter to 10 (from 100)
+
+Here is the commit with the parameter changes to the launch file:
+https://github.com/sheaffej/b2/commit/67234b842a3280dd32a838978d76fae568c4c22b
+
+And here is B2 navigating the kitchen after the parameter changes. Much better!!!
+[![B2 follow-on kitchen test (19 Aug 2018)](https://img.youtube.com/vi/rDFhwQ56HUw/0.jpg)](https://www.youtube.com/watch?v=rDFhwQ56HUw)
