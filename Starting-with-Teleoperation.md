@@ -38,3 +38,5 @@ But when testing using the joystick and `teleop_node` I realized the caster gets
 
 
 **Lesson learned:** If you aren't yet sure how your robot will work, don't spend much time on cosmetic design. Else it might end up driving backwards like B2 does now.
+
+**Next:** [Initial Autonomous Driving](https://github.com/sheaffej/b2/wiki/Initial-Autonomous-Driving)
