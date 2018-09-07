@@ -59,4 +59,5 @@ Here is the commit with the parameter changes to the launch file:
 https://github.com/sheaffej/b2/commit/67234b842a3280dd32a838978d76fae568c4c22b
 
 And here is B2 navigating the kitchen after the parameter changes. Much better!!!
+
 [![B2 follow-on kitchen test (19 Aug 2018)](https://img.youtube.com/vi/rDFhwQ56HUw/0.jpg)](https://www.youtube.com/watch?v=rDFhwQ56HUw)
