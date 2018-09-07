@@ -17,3 +17,5 @@ First, I modeled the robot in Fusion 360. Doing so allowed me to quickly think t
 |![](https://github.com/sheaffej/b2/blob/master/docs/images/b2_design_v1.png)|
 |:---:|
 |Initial Fusion 360 design|
+
+**Next:** [Building the Drive Base](https://github.com/sheaffej/b2/wiki/Building-the-Drive-Base)
