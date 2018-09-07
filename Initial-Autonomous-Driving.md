@@ -28,7 +28,7 @@ For example:
 
 ### Update: 19 Aug 2018
 
-After simply tuning some of the ROS node parameters, B2 is driving a lot better! 
+After simply tuning some of the ROS node parameters in the launch file, B2 is driving a lot better! 
 
 As I let B2 drive around the kitchen (without the cat this time) and monitoring the topics for the IR sensors, cmd_vel Twist, and Roboclaw SpeedCommand messages, I noticed a few things:
 * The QPPS rates to the Roboclaw during a turn were really low.
