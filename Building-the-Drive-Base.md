@@ -43,7 +43,7 @@ Ultimately, to understand how to calculate odometry I needed to learn some linea
 
 * [YouTube playlist: Essence of linear algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
 
-In the end, the equations and libraries I used to calculate odometry have the linear algebra "baked in", so my implementation didn't need to perform the math myself. However having studied the concepts, I felt confident that I understood what the equations and libraries were doing. It also made it much easier to catch a few bugs in my initial implementation since I could actually understand things like what a Quarternion vs. Euler was, and why/how you need to convert between them.
+In the end, the equations I used to calculate odometry have the linear algebra "baked in", so my implementation didn't need to perform the math myself. However having studied the concepts, I felt confident that I understood what the equations and libraries were doing. It also made it much easier to catch a few bugs in my initial implementation since I could actually understand things like what a Quarternion vs. Euler was, and why/how you need to convert between them.
 
 This answer below by Christoph Rösmann ultimately was the template I used for my odometry calculations. I came across this page early on during my research, and it made very little sense to me at that time. But then after studying the other topics above, when I stumbled on this page again this answer really pulled it all together for me.
 
